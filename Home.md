@@ -1,1 +1,0 @@
-Content that we need to track when getting in sync with the Angular repository is available at https://github.com/bampakoa/aio-translations
